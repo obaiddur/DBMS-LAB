@@ -1,0 +1,31 @@
+1. Describe deposit, branch from deposit table.
+ANS- DESC DEPOSIT;
+     DESC BRANCH;
+
+2. Describe borrow, customers tables. 
+ANS- DESC BORROW;
+     DESC CUSTOMERS;
+
+3. List all data from table DEPOSIT.
+ANS- SELECT * FROM DEPOSIT;
+
+4. List all data from table BORROW.
+ANS- SELECT * FROM BORROW;
+
+5. List all data from table CUSTOMERS.
+ANS- SELECT * FROM CUSTOMERS;
+
+6. List all data from table BRANCH.
+ANS- SELECT * FROM BRANCH;
+
+7. Give account no and amount of depositors.
+ANS- SELECT ACTNO, AMOUNT FROM DEPOSIT;
+
+8. Give name of depositors having amount greater than Rs. 4000.
+ANS- SELECT CNAME FROM DEPOSIT WHERE AMOUNT > 4000;
+
+9. Give name of customers who opened account after date '01-DEC-96'.
+ANS- SELECT CNAME FROM DEPOSIT WHERE ADATE > TO_DATE('01-DEC-96','DD-MON-YY');
+
+10. List all the customers from Bombay city.
+ANS- SELECT * FROM CUSTOMERS WHERE CITY='BOMBAY';
